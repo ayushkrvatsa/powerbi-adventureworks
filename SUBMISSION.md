@@ -12,7 +12,7 @@ Mapping of the assignment requirements to what is in this repository.
 | DAX: YTD, YoY growth, margin %, rolling averages | DONE | 11 measures, listed in `docs/ARCHITECTURE.md` |
 | Executive summary page with KPIs | DONE | Page 1: 6 visuals |
 | Drill-through page | PARTIAL | Product Details page exists; drill-through filter not configured |
-| Row-level security (regional managers) | DOCUMENTED, NOT CONFIGURED | `docs/RLS.md` |
+| Row-level security (regional managers) | CONFIGURED, NEEDS ONE DATA FIX | Role `Regional Manager` with `[User Email] = USERPRINCIPALNAME()`, relationship User Regions[Region] → SalesTerritory[Region]. The single sample row still says `North America` (a Group value), but Region values are `Northwest`, `Northeast`, etc. Change that cell to a real Region to make the test show data. |
 | Publish to Power BI Service + configure refresh | NOT DONE | Free licence; demo by screen recording instead |
 | One-page user guide | DONE | `docs/USER_GUIDE.md` |
 

@@ -19,8 +19,10 @@ Checks performed against the saved report (`Nexvia 1.pbix`) using Tabular Editor
 | Trend line has measure | PASS | lineChart fields: Date + Total Sales |
 | Category detail has values | PASS | tableEx fields: Category + Total Sales |
 | Product Details table fields | PASS | Category, Product, Sales Amount, Total Sales |
-| Drill-through filter configured | NOT DONE | No `pageBinding` in report definition |
-| Row-level security role configured | NOT DONE | No roles present in model |
+| Drill-through filter configured | DONE | `pageBinding` of type Drillthrough on Product Details with `Product[Category]` |
+| Row-level security role configured | DONE | Role `Regional Manager`, filter `[User Email] = USERPRINCIPALNAME()` |
+| RLS relationship | DONE | `User Regions[Region] → SalesTerritory[Region]`, active |
+| RLS sample data matches a real Region | NOT DONE | Sample row says `North America` (a Group value); real Region values are `Northwest`, `Northeast`, `Central`, `Southwest`, `Southeast`, `Canada`, `France`, `Germany`, `Australia`, `United Kingdom`, `Corporate HQ`. |
 | Published to Power BI Service | NOT DONE | Free licence; screen recording used instead |
 
 ## Notes
