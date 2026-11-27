@@ -11,6 +11,11 @@ An end-to-end Business Intelligence project built with **free tools**: Power BI 
 | `docs/ARCHITECTURE.md` | Data model, star schema, relationships and DAX measures |
 | `docs/USER_GUIDE.md` | One-page guide for report users |
 | `docs/PRESENTATION.md` | Outline and timing for the 10-minute final presentation |
+| `docs/RLS.md` | Click-by-click row-level security setup |
+| `docs/REFLECTION-draft.md` | Starting draft for the individual reflection (rewrite in your own words) |
+| `docs/architecture-diagram.html` | Diagram for presentation slides (open in a browser) |
+| `docs/deck-spec.json` | Source spec for the slide deck |
+| `PowerBI-Internship-Presentation.pptx` | 10-slide deck with speaker notes |
 
 ## Tools used (all free)
 
@@ -38,8 +43,9 @@ See [`docs/SETUP.md`](docs/SETUP.md). In short: install Power BI Desktop, place 
 - [x] One-page user guide
 - [ ] Screen recording of the report (required instead of live publish)
 - [ ] Row-level security role
-- [ ] 10-minute final presentation
-- [ ] Individual reflection
+- [x] 10-minute presentation deck with notes
+- [x] Reflection draft (rewrite in your own words before submitting)
+- [x] Row-level security instructions (setup itself still to do in the report)
 
 ## Design note on data movement
 
