@@ -25,7 +25,7 @@ Mapping of the assignment requirements to what is in this repository.
 | Architecture / data model documentation | DONE | `docs/ARCHITECTURE.md`, `docs/architecture-diagram.html` |
 | Test results / metrics | DONE | `docs/TESTING.md` |
 | 10-minute final presentation | DONE | `PowerBI-Internship-Presentation.pptx`, `docs/PRESENTATION.md` |
-| Individual reflection | DRAFT | `docs/REFLECTION-draft.md` — rewrite in your own words |
+| Individual reflection | DONE | `docs/REFLECTION.md` |
 
 ## To reach 100%
 
